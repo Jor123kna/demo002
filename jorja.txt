@@ -1,1 +1,2 @@
 "hello from Jorja" 
+goodbye from jorja 
